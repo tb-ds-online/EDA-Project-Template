@@ -26,7 +26,7 @@ cd EDA_Tematica
 uv sync
 ```
 
-Después, abrid los notebooks con el kernel de `.venv` y ejecutadlos en este orden:
+Después, abrid la carpeta `notebooks/`, elegid el kernel de `.venv` y ejecutadlos en este orden:
 
 1. `01_limpieza.ipynb`
 2. `02a_analisis.ipynb` y los demás notebooks `02`
@@ -35,17 +35,23 @@ Después, abrid los notebooks con el kernel de `.venv` y ejecutadlos en este ord
 ## Estructura
 
 ```text
-├── 01_limpieza.ipynb     # lee data/raw, comprueba y guarda en data/processed
-├── 02a_analisis.ipynb    # análisis, un notebook por persona
-├── 03_conclusiones.ipynb # versión final
-├── funciones.py          # funciones que se repiten
-├── HIPOTESIS.md          # hipótesis, escritas antes del análisis
-├── AI_LOG.md             # registro de uso de IA
-├── sql/                  # comprobaciones de calidad
-├── data/raw/             # datos originales, no se modifican
-├── data/processed/       # datos limpios
-├── figuras/              # gráficos exportados
-└── informe/              # informe.pdf y presentacion.pdf
+├── notebooks/
+│   ├── 01_limpieza.ipynb      # lee data/raw y guarda en data/processed
+│   ├── 02a_analisis.ipynb     # análisis, un notebook por persona
+│   └── 03_conclusiones.ipynb  # versión final
+├── src/eda/
+│   ├── funciones.py           # funciones que se repiten
+│   └── rutas.py               # rutas del proyecto
+├── sql/                       # comprobaciones de calidad
+├── data/
+│   ├── README.md              # ficha del dato
+│   ├── raw/                   # datos originales, no se modifican
+│   └── processed/             # datos limpios
+├── docs/
+│   ├── HIPOTESIS.md           # hipótesis, escritas antes del análisis
+│   └── AI_LOG.md              # registro de uso de IA
+├── figuras/                   # gráficos exportados
+└── informe/                   # informe.pdf y presentacion.pdf
 ```
 
 ## Límites
