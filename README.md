@@ -1,22 +1,57 @@
-# EDA-Project-Template
+# EDA · Título del proyecto
 
-Plantilla base para proyectos de EDA (Exploratory Data Analysis - Análisis Exploratorio de Datos) del Bootcamp de Data Science Online de The Bridge.
+> Plantilla del Project Break I. Rellenad cada apartado y borrad esta nota y los textos en cursiva.
 
-## Instrucciones de esta plantilla
+*Una o dos frases: qué pregunta respondéis y qué habéis encontrado.*
 
-Recordad que solo es necesario un repositorio por equipo. Para crearlo usando esta plantilla, el/la responsable del equipo debe seguir estos pasos:
+## La pregunta
 
-1. **Haz clic en el botón verde "Use this template"** en la parte superior derecha de este repositorio
-2. Selecciona **"Create a new repository"**
-3. Configura el nuevo repositorio:
-   - Añade el nombre que hayáis elegido para el proyecto, recordad que debe seguir la estructura EDA_<Temática_del_proyecto>, p.ej.: "EDA_Vivienda_Madrid"
-   - Añade una descripción (opcional)
-   - Selecciona que la visibilidad sea **pública**
-4. Haz clic en **"Create repository"**
-5. **Añade como colaboradores al resto del equipo**: Ve a Settings → Collaborators → Add people, e invita a tus compañeros usando sus usuarios de GitHub
-6. Clonad el nuevo repositorio en vuestros respectivos equipos mediante línea de comandos o usando GitHub Desktop
-7. Ya podéis empezar vuestro proyecto, y recordad leer el enunciado con calma y detenimiento
+*Qué queréis saber, a quién le sirve y qué decisión podría tomar con la respuesta.*
 
----
+## Lo que hemos encontrado
 
-**¡Buena suerte con vuestro análisis exploratorio de datos!**
+*Tres mensajes, con el dato que respalda cada uno y vuestro mejor gráfico.*
+
+## Los datos
+
+*Fuente, periodo y qué representa una fila. El detalle está en [data/README.md](data/README.md).*
+
+## Cómo reproducirlo
+
+Hace falta tener [uv](https://docs.astral.sh/uv/) instalado.
+
+```bash
+git clone https://github.com/usuario/EDA_Tematica.git
+cd EDA_Tematica
+uv sync
+```
+
+Después, abrid los notebooks con el kernel de `.venv` y ejecutadlos en este orden:
+
+1. `01_limpieza.ipynb`
+2. `02a_analisis.ipynb` y los demás notebooks `02`
+3. `03_conclusiones.ipynb`
+
+## Estructura
+
+```text
+├── 01_limpieza.ipynb     # lee data/raw, comprueba y guarda en data/processed
+├── 02a_analisis.ipynb    # análisis, un notebook por persona
+├── 03_conclusiones.ipynb # versión final
+├── funciones.py          # funciones que se repiten
+├── HIPOTESIS.md          # hipótesis, escritas antes del análisis
+├── AI_LOG.md             # registro de uso de IA
+├── sql/                  # comprobaciones de calidad
+├── data/raw/             # datos originales, no se modifican
+├── data/processed/       # datos limpios
+├── figuras/              # gráficos exportados
+└── informe/              # informe.pdf y presentacion.pdf
+```
+
+## Límites
+
+*Qué no se puede afirmar con estos datos.*
+
+## Equipo
+
+*Nombres con enlace a vuestro GitHub y, si queréis, a LinkedIn.*

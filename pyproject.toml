@@ -1,0 +1,17 @@
+[project]
+name = "eda-tematica"
+version = "0.1.0"
+description = "Proyecto EDA del bootcamp de Data Science & IA Online de The Bridge"
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=2.0.1",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+]
+
+[tool.uv]
+package = false
