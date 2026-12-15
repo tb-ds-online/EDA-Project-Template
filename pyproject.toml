@@ -1,5 +1,5 @@
 [project]
-name = "eda-tematica"
+name = "eda"
 version = "0.1.0"
 description = "Proyecto EDA del bootcamp de Data Science & IA Online de The Bridge"
 requires-python = ">=3.14"
@@ -13,5 +13,6 @@ dependencies = [
     "seaborn>=0.13.2",
 ]
 
-[tool.uv]
-package = false
+[build-system]
+requires = ["uv_build>=0.9,<1"]
+build-backend = "uv_build"
